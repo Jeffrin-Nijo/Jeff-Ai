@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d1c">
+  <title>Jeff AI — Your AI Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="app">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">J</div><div><b>JEFF AI</b><small>YOUR SMART ASSISTANT</small></div></div>
+      <button class="new-chat" id="newChat">＋ <span>New chat</span></button>
+      <div class="side-label">TRY ASKING</div>
+      <button class="suggestion" data-prompt="Explain photosynthesis in simple words.">🌱 <span>Explain a topic</span></button>
+      <button class="suggestion" data-prompt="What is 125 multiplied by 48? Show the steps.">🧮 <span>Solve a maths problem</span></button>
+      <button class="suggestion" data-prompt="Tell me 5 interesting general knowledge facts.">🌍 <span>General knowledge</span></button>
+      <button class="suggestion" data-prompt="Who invented the telephone?">💡 <span>Ask a question</span></button>
+      <div class="sidebar-bottom"><span class="status-dot"></span> AI service ready to connect</div>
+    </aside>
+    <section class="main">
+      <header class="topbar"><div class="mobile-brand">✦ JEFF AI</div><div class="top-pill"><span class="status-dot"></span> AI ASSISTANT</div></header>
+      <div class="conversation" id="conversation">
+        <section class="welcome" id="welcome">
+          <div class="welcome-icon">✦</div>
+          <p class="eyebrow">MEET YOUR AI ASSISTANT</p>
+          <h1>Hey there. What’s<br><span>on your mind?</span></h1>
+          <p class="welcome-copy">Ask me anything — maths, science, general knowledge, technology, writing, or everyday questions.</p>
+          <div class="prompt-grid">
+            <button class="prompt-card" data-prompt="What is artificial intelligence? Explain simply."><b>🧠 Understand AI</b><small>Explain artificial intelligence</small></button>
+            <button class="prompt-card" data-prompt="If I save ₹50 every day, how much will I save in one year?"><b>🧮 Quick calculation</b><small>Help me with a maths question</small></button>
+            <button class="prompt-card" data-prompt="Give me 5 important facts about India."><b>🇮🇳 Explore the world</b><small>Learn general knowledge</small></button>
+            <button class="prompt-card" data-prompt="Give me a simple study timetable for one week."><b>✍️ Get things done</b><small>Plan and organise my week</small></button>
+          </div>
+        </section>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </div>
+      <div class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="question" rows="1" placeholder="Message Jeff AI..." maxlength="4000" aria-label="Message Jeff AI"></textarea>
+          <button class="send" id="sendButton" type="submit" aria-label="Send message">↑</button>
+        </form>
+        <p class="disclaimer">Jeff AI can make mistakes. Check important information.</p>
+      </div>
+    </section>
+  </main>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
